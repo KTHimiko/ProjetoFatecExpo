@@ -51,7 +51,6 @@ Para que o script funcione, o ambiente precisa ter todas as ferramentas necessá
 # 2 - PHPStan
 
 A instalação do PHPStan é feita via Composer e é a mesma para todas as distribuições.
-Bash
 
 # 1. Instale o PHPStan globalmente
     composer global require phpstan/phpstan
@@ -94,7 +93,6 @@ Etapa A: Instalar o Java
 Etapa B: Instalar o ZAP (Universal para todos os Linux)
 
 O método oficial com o script .sh funciona em qualquer distribuição.
-Bash
 
 # Baixe o instalador do ZAP para Linux
     wget https://github.com/zaproxy/zaproxy/releases/download/v2.16.1/ZAP_2_16_1_unix.sh
@@ -152,7 +150,6 @@ A execução é um processo de duas etapas:
 Passo 1: Iniciar o OWASP ZAP em modo Daemon
 
 Abra um terminal e inicie o ZAP em segundo plano. Ele ficará ativo, esperando por comandos da API.
-Bash
 
 # Este comando permite que o ZAP aceite conexões de qualquer IP na rede
     zap.sh -daemon -host 0.0.0.0 -port 8080 -config api.disablekey=true -config api.addrs.addr.name=.* -config api.addrs.addr.regex=true
